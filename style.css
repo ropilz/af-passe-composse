@@ -76,7 +76,7 @@ button[disabled] {
     right: 10px;
 }
 
-#index {
+#index, #tenses {
     display: flex;
     justify-content: flex-start;
     flex-direction: column;
