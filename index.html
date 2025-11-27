@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
         <script src="./main.js"></script>
         <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
         <link href="./style.css" rel="stylesheet" type="text/css" />
@@ -16,8 +17,14 @@
         </script>
     </head>
     <body onload="ready()">
-        <div class="area" id="questions">
-            <h1>Test passé composé</h1>
+        <div class="area menu" id="tenses">
+            <h1>Choisir le temps</h1>
+            <button class="menu-button" onclick="selectTense('passe-compose')">Passé Composé</button>
+            <button class="menu-button" onclick="selectTense('futur-simple')">Futur Simple</button>
+        </div>
+
+        <div class="area hidden" id="questions">
+            <h1 id="test-title">Test passé composé</h1>
             <div>
                 <h2><span id="verb"></span></h2>
                 <input autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" id="response"/>
